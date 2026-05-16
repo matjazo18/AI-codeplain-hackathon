@@ -1,0 +1,19 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER PROMPT (to paste into the first text field)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+i am thinking about developing a strava-like app that will motivate students to share their school work with each other. they can give each other kudos for completed assignments, study sessions, and projects
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FIRST STREAM TEXT (AI reaction shown after the prompt is sent)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+love it — a strava-style social loop built for students, but for school work instead of workouts. kudos as the lightweight nudge that keeps classmates accountable. peer pressure for studying is a sticky loop. let's lock in the fundamentals first ↓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECOND TEXT FIELD CONTENT (to paste manually into the describe step)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+uni students who want to stay on top of coursework but lack accountability. core loop: log a completed assignment, study session, or project, post it to the campus feed, classmates drop kudos and comments. weekly challenges within your university let cohorts compete (most assignments done, longest study streak, most early-morning sessions). every uni gets a leaderboard. onboarding gated by .edu email so the network stays student-only. profile shows weekly stats, current study streak, and badges. push notifications when a classmate posts, when a streak is at risk, and at weekly challenge resets. differentiator from strava is the closed campus social graph and academic-calendar-aware challenges (finals-week sprints, semester-start kickoffs).
